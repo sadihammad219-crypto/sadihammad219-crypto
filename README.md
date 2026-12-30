@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/hero.svg" alt="Hammad Sadi — Junior AI/ML Engineer and AI Agent Developer. LLMs, RAG and Intelligent Automation." width="100%"/>
+<img src="./assets/hero.svg" alt="Hammad Sadi — AI/ML Engineer and AI Agent Developer. LLMs, RAG and Intelligent Automation." width="100%"/>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Let%27s%20connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hammad-sadi-7a44993ba/)
 [![Repositories](https://img.shields.io/badge/GitHub-View%20projects-24292F?style=flat-square&logo=github&logoColor=white)](https://github.com/sadihammad219-crypto?tab=repositories)
