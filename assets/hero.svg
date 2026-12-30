@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+<title id="title">Hammad Sadi — Junior AI/ML Engineer and AI Agent Developer</title>
+<desc id="desc">Midnight-blue banner with teal neural network paths, representing machine learning, retrieval and automation.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#07131F"/><stop offset="1" stop-color="#102A3A"/></linearGradient>
+  <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#2DD4BF"/><stop offset="1" stop-color="#38BDF8"/></linearGradient>
+  <radialGradient id="halo"><stop stop-color="#0EA5E9" stop-opacity=".18"/><stop offset="1" stop-color="#0EA5E9" stop-opacity="0"/></radialGradient>
+  <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#B6E7F5" stroke-opacity=".045"/></pattern>
+</defs>
+<rect width="1200" height="300" rx="18" fill="url(#bg)"/>
+<rect x="1" y="1" width="1198" height="298" rx="17" fill="none" stroke="#35596C"/>
+<rect width="1200" height="300" rx="18" fill="url(#grid)"/>
+<rect x="32" y="34" width="5" height="232" rx="2.5" fill="url(#edge)"/>
+<ellipse cx="1004" cy="150" rx="195" ry="145" fill="url(#halo)"/>
+<g stroke="#3A8092" stroke-width="1.5" fill="none" opacity=".72">
+<path d="M838 72L910 118L1000 64L1091 112L1148 45M838 72L1000 64M910 118L965 186L1091 112L1148 205M1000 64L965 186L1062 247L1148 205M965 186L850 230L910 118M1091 112L1062 247"/>
+<path d="M838 72H790V30H736M850 230H793V270H736M1148 45H1170M1148 205H1170" stroke-dasharray="5 6"/>
+</g>
+<g fill="#102F43" stroke="#5EEAD4" stroke-width="2">
+<circle cx="838" cy="72" r="8"/><circle cx="910" cy="118" r="13"/><circle cx="1000" cy="64" r="8"/><circle cx="1091" cy="112" r="13"/><circle cx="1148" cy="45" r="6"/><circle cx="850" cy="230" r="8"/><circle cx="1062" cy="247" r="9"/><circle cx="1148" cy="205" r="8"/>
+<circle cx="965" cy="186" r="26" fill="#0B2333" stroke="#38BDF8" stroke-width="2.5"/><circle cx="965" cy="186" r="11" fill="#38BDF8" stroke="none"/>
+</g>
+<g fill="#5EEAD4" font-family="ui-monospace, monospace" font-size="12" letter-spacing="2"><text x="911" y="93">RETRIEVE</text><text x="1091" y="142" text-anchor="middle">REASON</text><text x="965" y="227" text-anchor="middle">EXECUTE</text></g>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="66" y="66" fill="#5EEAD4" font-size="17" font-weight="700" letter-spacing="3">AI ENGINEERING PORTFOLIO</text>
+<text x="62" y="133" fill="#F0F9FF" font-size="62" font-weight="700" letter-spacing="-1.2">Hammad Sadi</text>
+<text x="66" y="181" fill="#E0F2FE" font-size="31" font-weight="600">Junior AI/ML Engineer &amp; AI Agent Developer</text>
+<text x="66" y="222" fill="#9AC4D7" font-size="23">LLMs · RAG · Intelligent Automation</text>
+<text x="66" y="261" fill="#B5E7E4" font-size="18" font-weight="600">Python  /  LangGraph  /  n8n  /  FastAPI</text>
+</g>
+</svg>
