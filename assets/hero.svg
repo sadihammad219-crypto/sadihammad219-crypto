@@ -24,7 +24,7 @@
 <g font-family="Arial, Helvetica, sans-serif">
 <text x="66" y="66" fill="#5EEAD4" font-size="17" font-weight="700" letter-spacing="3">AI ENGINEERING PORTFOLIO</text>
 <text x="62" y="133" fill="#F0F9FF" font-size="62" font-weight="700" letter-spacing="-1.2">Hammad Sadi</text>
-<text x="66" y="181" fill="#E0F2FE" font-size="31" font-weight="600">Junior AI/ML Engineer &amp; AI Agent Developer</text>
+<text x="66" y="181" fill="#E0F2FE" font-size="31" font-weight="600">AI/ML Engineer &amp; AI Agent Developer</text>
 <text x="66" y="222" fill="#9AC4D7" font-size="23">LLMs · RAG · Intelligent Automation</text>
 <text x="66" y="261" fill="#B5E7E4" font-size="18" font-weight="600">Python  /  LangGraph  /  n8n  /  FastAPI</text>
 </g>
