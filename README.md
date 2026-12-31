@@ -2,7 +2,7 @@
 
 <img src="./assets/hero.svg" alt="Hammad Sadi — AI/ML Engineer and AI Agent Developer. LLMs, RAG and Intelligent Automation." width="100%"/>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit%20website-0F766E?style=flat-square&logo=googlechrome&logoColor=white)](https://hammad-sadi-portfolio.hammad-sadi-9097.chatgpt.site)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit%20website-0F766E?style=flat-square&logo=googlechrome&logoColor=white)](https://hammadsadi.pages.dev)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Let%27s%20connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hammad-sadi-7a44993ba/)
 [![Repositories](https://img.shields.io/badge/GitHub-View%20projects-24292F?style=flat-square&logo=github&logoColor=white)](https://github.com/sadihammad219-crypto?tab=repositories)
 ![Open to remote opportunities](https://img.shields.io/badge/Open%20to-Remote%20AI%20roles-0F766E?style=flat-square)
@@ -97,4 +97,4 @@ I'm a mathematics student and aspiring AI/ML engineer based in Bangladesh. I enj
 
 I'm interested in building useful AI systems with teams working on LLM applications, agent workflows and ML-backed tools. I'm open to collaboration, project feedback and junior remote opportunities.
 
-**[Visit my portfolio](https://hammad-sadi-portfolio.hammad-sadi-9097.chatgpt.site)** · **[Connect with me on LinkedIn](https://www.linkedin.com/in/hammad-sadi-7a44993ba/)** · **[Browse my repositories](https://github.com/sadihammad219-crypto?tab=repositories)**
+**[Visit my portfolio](https://hammadsadi.pages.dev)** · **[Connect with me on LinkedIn](https://www.linkedin.com/in/hammad-sadi-7a44993ba/)** · **[Browse my repositories](https://github.com/sadihammad219-crypto?tab=repositories)**
